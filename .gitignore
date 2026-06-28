@@ -1,0 +1,22 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.tools/
+
+# Local runtime state and generated artifacts.
+work/
+outputs/
+
+# Secrets and machine-local configuration.
+.env
+.env.*
+!.env.example

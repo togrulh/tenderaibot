@@ -1,0 +1,14 @@
+[project]
+name = "tender-radar"
+version = "0.1.0"
+description = "AI-assisted tender matching MVP for Azerbaijan public procurement alerts."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+tender-radar = "tender_radar.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
